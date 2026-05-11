@@ -1,0 +1,201 @@
+/*================================ header ==================================*/
+.fixed-block-header {
+    position: fixed;
+    top: 0px;   /* Прижать к верхнему краю */
+    left: 0px;  /* Прижать к левому краю */
+    width: 100%; /* Ширина по желанию */
+    height: 100px;
+    
+    display: flex;
+    flex-direction: column;
+
+  }
+
+img {
+  display: block; /* Убираем отступы вокруг изображения */
+  max-width: 100%; /* Ширина изображения не превышает ширину контейнера */
+  height: auto; /* Высота изображения автоматически подстраивается */
+}
+
+.logo {
+  display: flex;
+  align-items: center; /* Выравнивание по вертикали */
+  justify-content: left; /* Выравнивание по горизонтали */
+  width: 100px; /* Ширина логотипа */
+  height: 100px; /* Высота логотипа автоматически подстраивается */
+  position: fixed;
+  border: 16px solid transparent; /* Прозрачная рамка вокруг логотипа */
+  
+}
+
+.radius {
+  border-radius: 16px; /* Делает рамку вокруг логотипа круглой */
+}
+
+.header-text-logo{
+  display: flex;
+  align-items: center; /* Выравнивание по вертикали */
+  justify-content: left; /* Выравнивание по горизонтали */
+  height: 100%;
+  width: 100%;
+}
+
+.MyShopName {
+  padding-left: 120px; /* Отступ слева для текста */
+  padding-right: 20px;
+}
+
+.header-text{
+  text-align: left;
+  font-size: 15px;  /*размер шрифта*/
+  font-weight: normal; /*задаёт насыщенность шрифта: от самого тонкого до самого жирного начертания.*/
+  margin-bottom: 10px;
+  margin-top: 10px;
+  background-color: none; /*цвет фона текста может перекрывать основной фон*/
+}
+
+
+
+
+                        /*bread-crumbs*/
+
+.bread-crumbs {
+  
+  padding-left: 20px;
+  width : 100%;
+  height: auto;
+  
+}
+
+.h4{
+  font-size: 18px;
+  padding: 10px 20px;    /* Равномерно увеличивает область клика */
+  line-height: 1.5;  /* Убирает лишний отступ сверху/снизу */
+}
+
+
+
+
+                    /*header-contacts*/
+.block {
+  
+  max-width : 100%;
+  max-height: 20%;
+}
+                    
+
+.header-contacts {
+    display: flex;
+    flex-direction: column; /* Контакты друг под другом */
+    align-items: flex-end;  /* Выравнивание текста внутри контейнера по правому краю */
+    gap: 2px;
+    width: 100%;             /* Расстояние между телефоном и почтой */
+    padding-right: 20px;
+    padding-left: 20px;
+    margin-inline-end: 20px;
+}
+
+
+.header-contacts a {
+    color: white;
+    text-decoration: none;  /* Убираем подчеркивание */
+    font-size: 14px;
+}
+
+.header-contacts a:hover {
+    text-decoration: underline; /* Подчеркивание при наведении */
+}
+
+
+
+/*========================  body  ==========================================*/
+
+body {
+  margin: 0; /* Убираем отступы вокруг страницы */
+  padding: 0; /* Убираем отступы вокруг страницы */
+  padding-top: 150px; /* Отступ сверху для контента, чтобы не перекрывать фиксированный блок */
+  
+  background-image: url('../img/Fantesy.jpg'); /* Путь к вашему изображению */
+  background-size: cover;                /* Растянуть на весь экран */
+  background-repeat: no-repeat;           /* Не повторять картинку */
+  background-position: center;           /* Центрировать */
+  background-attachment: fixed;          /* Зафиксировать при прокрутке */
+  height: 100vh;                         /* Высота равна 100% высоты экрана */
+
+  
+}
+
+                            /*body*/
+                            
+                            /*img_03*/
+
+.img2 {
+  display: block; /* Убираем отступы вокруг изображения */
+  width: 100%; /* Ширина по желанию */
+  height: auto; /* Высота автоматически подстраивается */
+  object-fit: cover; /* Чтобы картинка не растягивалась */
+  
+}
+
+
+
+
+
+
+.container_img2 {
+  display: flex;
+  flex-direction: absolute; /*  друг под другом */
+  align-items: center;  /* Выравнивание внутри контейнера по центру */
+  gap: 10px;
+  
+  width: 600px;
+  height: 400px;            
+  padding-right: 20px;
+  padding-left: 20px;
+}
+
+
+
+
+
+
+.container_img3 {
+  display: flex;
+  flex-direction: column; /*  друг под другом */
+  align-items: center;  /* Выравнивание внутри контейнера по центру */
+  gap: 250px;
+  width: 100%;             
+  padding-right: 20px;
+  padding-left: 20px;
+  
+}
+
+
+
+
+
+
+
+
+
+.container_img_03 {
+  display: flex;
+  flex-direction: column; /*  друг под другом */
+  align-items: center;  /* Выравнивание внутри контейнера по центру */
+  z-index: 1000; /* Очень высокий приоритет */
+  position: fixed; /* Абсолютное позиционирование */
+  top: 150px; /* Прижать к верхнему краю */
+  left: 748px; /* Прижать к левому краю */
+  background-attachment: fixed;
+  width: 600px; 
+  height: auto;            
+  transition: transform 0.3s ease; /* Плавность */
+  transform: container_img_03 top 150px; /* Изначальное положение при загрузке страницы */
+  
+}
+
+
+.container_img_03:hover{
+    transform: scale(1.5); /* Увеличение в 1.5 раза */
+    transform: top 150px; /* Прижать к верхнему краю */
+}
